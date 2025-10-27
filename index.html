@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitio Responsive con Bootstrap</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-secondary">
+        <div class="container-fluid">
+            <a class="navbar-brand text-light fw-bold" href="#">LOREM IPSUM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link text-light" href="#">Dolor</a></li>
+                    <li class="nav-item"><a class="nav-link text-light" href="#">Sit</a></li>
+                    <li class="nav-item"><a class="nav-link text-light" href="#">Amet</a></li>
+                    <!-- Opciones solo visibles en pantallas md o menores -->
+                    <li class="nav-item d-md-block d-lg-none mt-3">
+                        <a class="nav-link text-light" data-bs-toggle="collapse" href="#opciones" role="button"
+                            aria-expanded="false" aria-controls="opciones">Opciones</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search">
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="collapse d-lg-none" id="opciones">
+        <div class="container py-3 d-flex justify-content-center">
+            <div class="list-group w-75 w-md-50">
+                <a href="#" class="list-group-item list-group-item-action text-md-center text-start text-decoration-underline">Opción 1</a>
+                <a href="#" class="list-group-item list-group-item-action text-md-center text-start text-decoration-underline">Opción 2</a>
+                <a href="#" class="list-group-item list-group-item-action text-md-center text-start text-decoration-underline">Opción 3</a>
+                <a href="#" class="list-group-item list-group-item-action text-md-center text-start text-decoration-underline">Opción 4</a>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="col-lg-10">
+        <h2 class="text-center mt-5">Lorem ipsum...</h2>
+
+        <!-- Carrusel -->
+        <div id="carouselText" class="carousel slide text-center" data-bs-ride="carousel" data-bs-interval="2000">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <p><strong>...vestibulum mollis, tortor ac congue commodo</strong></p>
+                </div>
+                <div class="carousel-item">
+                    <p><strong>...quisque mi lorem, laoreet eu urna sit amet</strong></p>
+                </div>
+                <div class="carousel-item">
+                    <p><strong>...nullam laoreet, elit quis hendrerit maximus</strong></p>
+                </div>
+            </div>
+        </div>
+
+
+        <main class="container-fluid my-4">
+            <div class="row">
+                <aside class="col-lg-3 mb-3 d-none d-lg-block">
+                    <div class="list-group">
+                        <a href="#" class="list-group-item list-group-item-action text-decoration-underline">Opción 1</a>
+                        <a href="#" class="list-group-item list-group-item-action text-decoration-underline">Opción 2</a>
+                        <a href="#" class="list-group-item list-group-item-action text-decoration-underline">Opción 3</a>
+                        <a href="#" class="list-group-item list-group-item-action text-decoration-underline">Opción 4</a>
+                    </div>
+                </aside>
+
+
+                <!-- Texto -->
+                <section class="col-lg-9">
+                    <div class="texto mt-4">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum mollis, tortor ac
+                            congue
+                            commodo, nisi neque bibendum elit, quis vulputate dolor augue ut mauris. Phasellus
+                            eleifend
+                            semper tempor. Quisque mi lorem, laoreet eu urna sit amet, tempor volutpat est.
+                            Vestibulum
+                            lobortis nulla vel odio laoreet, iaculis rhoncus neque porttitor. Mauris mattis
+                            porttitor erat,
+                            in pharetra risus fringilla lobortis. Vestibulum et ante commodo, imperdiet neque ac,
+                            tempus
+                            felis. Nullam sed pharetra purus. Donec sit amet ultricies nisi. In mi velit, fringilla
+                            sed
+                            velit vel, ornare varius dui. Nunc viverra diam sit amet mollis posuere. Nullam semper
+                            odio in
+                            consectetur ornare.</p>
+                        <p>Fusce vitae enim et tellus lacinia condimentum eu at massa. Nullam laoreet, elit quis
+                            hendrerit
+                            maximus, ante sem congue lorem, at vestibulum felis mauris et arcu. Proin suscipit orci
+                            mi, ut
+                            hendrerit mi molestie nec. Donec efficitur risus erat, eu auctor massa molestie vitae.
+                            Orci
+                            varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec
+                            lectus
+                            ligula, ultricies ut est nec, varius tincidunt est.</p>
+                        <p>In aliquet fringilla libero, quis dapibus massa tincidunt a. Orci varius natoque
+                            penatibus et
+                            magnis dis parturient montes, nascetur ridiculus mus.</p>
+                    </div>
+                </section>
+            </div>
+
+    </div>
+    </div>
+    </main>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
